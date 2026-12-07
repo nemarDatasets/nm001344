@@ -2,7 +2,7 @@
   "Name": "MultiModal Vigilance (MMV): raw EEG and EOG during RSVP and SSVEP brain-computer interface tasks (18 participants, 4 sessions)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.1",
+  "Version": "1.0.2",
   "License": "CC-BY-4.0",
   "Authors": [
     "Wei Wei",

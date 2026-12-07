@@ -19,7 +19,7 @@ The publication describes the record's four directories (Raw Data, Preprocessed 
 
 ## Participants, sessions and recordings
 
-- Participants: 18. The publication states that eighteen voluntary participants were recruited; the record holds data for subject-01 to subject-18, labelled `sub-01` to `sub-18` here. `participants.tsv` gives age, sex and handedness per participant.
+- Participants: 18. The publication states that eighteen voluntary participants were recruited; the record holds data for subject-01 to subject-18, labelled `sub-01` to `sub-18` here. `participants.tsv` lists the labels only; per-participant demographics were not included because they could not be checked against a source table. The publication reports for the group: twelve males and six females, ages 24.00 ± 2.54 years, all right-handed.
 - Sessions: `ses-01` to `ses-04`, the four experimental sessions of the source (one per day). Each participant has two RSVP sessions and two SSVEP sessions; which session numbers hold which task differs between participants, as in the source.
 - Runs: `run-01` and `run-02` are the source's blocks 01 and 02: a short calibration block (about 3 to 7 minutes) and, after a 3-minute rest, the long vigilance block (about 113 to 126 minutes for RSVP, 91 to 93 minutes for SSVEP).
 - Recordings: 144 continuous recordings (18 participants x 4 sessions x 2 blocks), 131.26 h in total, measured from the file headers.

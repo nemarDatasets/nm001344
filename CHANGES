@@ -1,3 +1,7 @@
+1.0.2 2026-12-07
+  - participants.tsv now lists the subject labels only: the per-participant age, sex and handedness columns were removed because no source table was found to verify them (independent audit finding). The README gives the group-level figures stated in the publication instead.
+  - Version in dataset_description.json set to 1.0.2.
+
 1.0.1 2026-12-07
   - Name and README title now say what the dataset contains (raw EEG and EOG of 18 participants in four RSVP/SSVEP BCI sessions); the source record title "MultiModal Vigilance dataset", creators, DOI and version V3 are kept in the README Source and Citation sections and in HowToAcknowledge.
   - README rewritten: which source files were converted (raw .cnt EEG/EOG) and which were left out (eye tracking, biosignals, processed data, code), participant, session, run and task labels, trigger codes, and the channel layout per task (the earlier text gave a single 62-channel count; the files hold 64 or 63 EEG-typed channels including the mastoids, plus HEO and VEO).
