@@ -1,8 +1,8 @@
 {
-  "Name": "MultiModal Vigilance dataset",
+  "Name": "MultiModal Vigilance (MMV): raw EEG and EOG during RSVP and SSVEP brain-computer interface tasks (18 participants, 4 sessions)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "License": "CC-BY-4.0",
   "Authors": [
     "Wei Wei",
@@ -10,7 +10,7 @@
     "Shuang Qiu",
     "Huiguang He"
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "HowToAcknowledge": "Please cite the source record (Wei, Wang, Qiu & He, 2024, 'MultiModal Vigilance dataset', Science Data Bank, doi:10.57760/sciencedb.ai.00010, version V3) and the publication Wei, Wang, Qiu & He (2024), Scientific Data, doi:10.1038/s41597-024-03729-8.",
   "EthicsApprovals": [
     "The experiment was carried out according to the Declaration of Helsinki. The ethical committee of the Institute of Automation, Chinese Academy of Sciences (institution number: EC-20230427-1014) approved this study, approved number: IA21-2203-18. All participants were asked to sign the informed consent before the experiments. These participants were identified only by their aliases “subject-01” through “subject-18”."
   ],
@@ -22,7 +22,8 @@
     }
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1038/s41597-024-03729-8"
+    "https://doi.org/10.1038/s41597-024-03729-8",
+    "https://doi.org/10.57760/sciencedb.ai.00010"
   ],
   "GeneratedBy": [
     {
