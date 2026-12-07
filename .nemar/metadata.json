@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wei Wei": {},
+    "Kangning Wang": {
+      "orcid": "0000-0001-6345-5086"
+    },
+    "Shuang Qiu": {},
+    "Huiguang He": {
+      "orcid": "0000-0002-0684-1711"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.57760/sciencedb.ai.00010",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03729-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001344",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001344",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "MultiModal Vigilance dataset",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "116 GB (326 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "The MultiModal Vigilance (MMV) dataset provides 131.26 hours of raw continuous 1,000 Hz, 62-channel scalp EEG and 4-electrode EOG from 18 healthy adults performing two brain-computer interface vigilance tasks. Each participant completed four sessions, two with rapid serial visual presentation (RSVP) target retrieval and two with steady-state visual evoked potential (SSVEP) cursor control. Each session had a short calibration block and a long sustained-vigilance block. The data were converted from Neuroscan CNT to BIDS-EEG in BrainVision format.",
+  "methods_description": "Recordings were made with a Neuroscan SynAmps2 amplifier at 1,000 Hz using the 10-20 system, with AFz as ground. The reference was Cz in RSVP sessions and left mastoid M1 in SSVEP sessions. In RSVP, street-scene images were presented at 10 Hz with 4% targets. In SSVEP, four flicker targets at 8-11 Hz were decoded online with filter-bank CCA. Each session had a 3-minute calibration block, a 3-minute rest, and a long vigilance block of about 120 min (RSVP) or 90 min (SSVEP).",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electrooculography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004585"
+    },
+    {
+      "term": "vigilance"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "RSVP"
+    },
+    {
+      "term": "SSVEP"
+    }
+  ],
+  "source_hash": "dc3b8cb4c8ec695bf31788828c4d6f8093581ffbdfd2ecb582c3b06f5ea1b5b0"
+}
