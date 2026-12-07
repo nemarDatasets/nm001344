@@ -1,0 +1,48 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-15_ses-03_task-ssvep_run-01_eeg.eeg
+
+[Marker Infos]
+Mk1=New Segment,,1,1,0
+Mk2=Stimulus,9,7279,1,0
+Mk3=Stimulus,9,12687,1,0
+Mk4=Stimulus,9,16975,1,0
+Mk5=Stimulus,9,21271,1,0
+Mk6=Stimulus,9,25568,1,0
+Mk7=Stimulus,9,29866,1,0
+Mk8=Stimulus,9,34146,1,0
+Mk9=Stimulus,9,38431,1,0
+Mk10=Stimulus,9,42721,1,0
+Mk11=Stimulus,9,46999,1,0
+Mk12=Stimulus,9,51291,1,0
+Mk13=Stimulus,9,55591,1,0
+Mk14=Stimulus,9,59891,1,0
+Mk15=Stimulus,9,64201,1,0
+Mk16=Stimulus,9,68503,1,0
+Mk17=Stimulus,9,72803,1,0
+Mk18=Stimulus,9,77103,1,0
+Mk19=Stimulus,9,81422,1,0
+Mk20=Stimulus,9,85721,1,0
+Mk21=Stimulus,9,90031,1,0
+Mk22=Stimulus,9,94327,1,0
+Mk23=Stimulus,9,98623,1,0
+Mk24=Stimulus,9,102915,1,0
+Mk25=Stimulus,9,107220,1,0
+Mk26=Stimulus,9,111519,1,0
+Mk27=Stimulus,9,115820,1,0
+Mk28=Stimulus,9,120126,1,0
+Mk29=Stimulus,9,124427,1,0
+Mk30=Stimulus,9,128721,1,0
+Mk31=Stimulus,9,133030,1,0
+Mk32=Stimulus,9,137328,1,0
+Mk33=Stimulus,9,141640,1,0
+Mk34=Stimulus,9,145933,1,0
+Mk35=Stimulus,9,150239,1,0
+Mk36=Stimulus,9,154540,1,0
+Mk37=Stimulus,9,158845,1,0
+Mk38=Stimulus,9,163141,1,0
+Mk39=Stimulus,9,167444,1,0
+Mk40=Stimulus,9,171745,1,0
+Mk41=Stimulus,9,176051,1,0

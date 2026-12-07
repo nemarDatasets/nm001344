@@ -1,0 +1,26 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to start of recording",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Event duration in seconds",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Event onset in integer samples (0-indexed at 1000 Hz)",
+    "LongName": "Event sample"
+  },
+  "trial_type": {
+    "Description": "Experimental trigger code recorded in Neuroscan .cnt urevent stream (Wei et al., Scientific Data 2024, Table 5)",
+    "Levels": {
+      "1": "RSVP target image onset (street scene containing pedestrian(s) presented at 10 Hz, 4% target probability; Table 5)",
+      "2": "RSVP non-target image onset (street scene without pedestrians presented at 10 Hz; Table 5)",
+      "3": "Participant spacebar push-button target detection response in RSVP task (Table 5)",
+      "9": "SSVEP 4-second trial/segment onset across 8/9/10/11 Hz visual flicker cursor-control task (Table 5)"
+    },
+    "LongName": "Event category"
+  }
+}

@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG conversion of MultiModal Vigilance (MMV, ScienceDB 10.57760/sciencedb.ai.00010 V3; 18 participants, 72 sessions / 144 runs totaling 131.26 hours of raw 1000 Hz Neuroscan SynAmps2 EEG+EOG across RSVP and SSVEP BCI vigilance tasks).

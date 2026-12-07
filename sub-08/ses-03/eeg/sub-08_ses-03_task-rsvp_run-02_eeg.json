@@ -1,0 +1,22 @@
+{
+  "TaskName": "rsvp",
+  "TaskDescription": "RSVP-based sustained-vigilance BCI target-image retrieval task: run-01 is a 3-min short-term calibration block and run-02 is a ~120-min sustained target-search block presenting MIT CSAIL street scenes at 10 Hz (4% pedestrian target probability; spacebar target response; Wei et al., Scientific Data 2024).",
+  "Manufacturer": "Neuroscan",
+  "ManufacturersModelName": "SynAmps2",
+  "EEGPlacementScheme": "10-20",
+  "EEGReference": "Cz",
+  "EEGGround": "AFz",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": "n/a",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 7282.28,
+  "InstitutionName": "Institute of Automation, Chinese Academy of Sciences"
+}

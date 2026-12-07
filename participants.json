@@ -1,0 +1,19 @@
+{
+  "age": {
+    "Description": "Age of the participant at the time of recording",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex of the participant",
+    "Levels": {
+      "M": "Male",
+      "F": "Female"
+    }
+  },
+  "handedness": {
+    "Description": "Dominant hand of the participant",
+    "Levels": {
+      "R": "Right-handed"
+    }
+  }
+}
