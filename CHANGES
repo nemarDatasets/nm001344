@@ -1,3 +1,9 @@
+1.0.3 2026-12-11
+  - Metadata-only revision answering NEMAR review UID 223114: Name in dataset_description.json, the README heading and the NEMAR metadata title are now the published source dataset title "MultiModal Vigilance dataset" (https://doi.org/10.57760/sciencedb.ai.00010, version V3).
+  - README keeps the description that this copy contains the EEG/EOG subset used for the RSVP and SSVEP tasks (scope sentence added under the heading). Source DOI, version V3, creators and CC-BY-4.0 licence unchanged.
+  - Added .gitattributes so JSON, TSV, HTML, VHDR, VMRK and Markdown files stay in regular Git. No recordings changed.
+  - Version in dataset_description.json set to 1.0.3.
+
 1.0.2 2026-12-07
   - participants.tsv now lists the subject labels only: the per-participant age, sex and handedness columns were removed because no source table was found to verify them (independent audit finding). The README gives the group-level figures stated in the publication instead.
   - Version in dataset_description.json set to 1.0.2.

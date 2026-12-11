@@ -1,4 +1,6 @@
-# MultiModal Vigilance (MMV): raw EEG and EOG during RSVP and SSVEP brain-computer interface tasks (18 participants, 4 sessions)
+# MultiModal Vigilance dataset
+
+This NEMAR copy contains the EEG/EOG subset of the MultiModal Vigilance dataset used for the RSVP and SSVEP tasks: raw continuous EEG and EOG of 18 participants in four sessions each (two RSVP, two SSVEP), 144 recordings. The title above is the published title of the source record (Science Data Bank, https://doi.org/10.57760/sciencedb.ai.00010 , version V3).
 
 ## What this dataset is
 
