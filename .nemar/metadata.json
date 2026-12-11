@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MultiModal Vigilance dataset",
-  "description": "Raw continuous EEG and EOG recordings (Neuroscan SynAmps2, 1000 Hz) from 18 healthy adults, each recorded in four sessions while performing long brain-computer interface tasks designed to study vigilance. Two sessions used a rapid serial visual presentation (RSVP) target-image retrieval task and two used a steady-state visual evoked potential (SSVEP) cursor-control task. This copy contains the EEG/EOG subset of the MultiModal Vigilance dataset, converted to BIDS-EEG with BrainVision files and no filtering or re-referencing.",
-  "methods_description": "Eighteen participants completed four sessions on four separate days. Each session had a short calibration block followed by a long vigilance block of about 91 to 126 minutes. RSVP sessions presented street-scene images at 10 Hz with about 4% pedestrian targets, and participants pressed the space bar for targets. SSVEP sessions used four flickering targets at 8, 9, 10 and 11 Hz to control a cursor. EEG (62 scalp electrodes plus mastoids) and horizontal and vertical EOG were recorded with a Neuroscan SynAmps2 at 1000 Hz, with ground at AFz.",
+  "description": "Raw continuous EEG and EOG recordings (Neuroscan SynAmps2, 1000 Hz) from 18 healthy adults, each recorded in four sessions on separate days during long brain-computer interface tasks designed to study vigilance. Two sessions used a rapid serial visual presentation (RSVP) target-image retrieval task and two used a steady-state visual evoked potential (SSVEP) cursor-control task. This copy contains only the EEG/EOG subset of the source MultiModal Vigilance record (144 recordings, about 131 hours), converted to BIDS without filtering or resampling.",
+  "methods_description": "EEG was recorded with a Neuroscan SynAmps2 amplifier at 1000 Hz. RSVP sessions used 64 EEG channels and SSVEP sessions 63 EEG channels, with HEO and VEO EOG channels and ground at AFz. Each session had a short calibration block and, after a 3-minute rest, a long vigilance block. RSVP showed street-scene images at 10 Hz with about 4% pedestrian targets and a space-bar response. SSVEP used four flickering targets at 8, 9, 10 and 11 Hz to control a cursor. Raw CNT files were converted to BrainVision format (32-bit float).",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,6 +34,11 @@
     },
     {
       "term": "SSVEP"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -76,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2a67cdb6c1a4adfdaa1f6d67f218c3c2bb234510924858604032e767547ba993"
+  "source_hash": "2c56a8e2123071f1808b1ab2115d409ec849bfd92beb52c16bfe31ed65347b2e"
 }
