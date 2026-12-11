@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MultiModal Vigilance dataset",
-  "description": "Raw continuous EEG and EOG recordings from 18 healthy adults, each measured in four sessions on separate days during long brain-computer interface tasks designed to study vigilance. Two sessions used a rapid serial visual presentation (RSVP) target-image retrieval task and two used a steady-state visual evoked potential (SSVEP) cursor-control task. This BIDS version contains only the EEG/EOG portion of the MultiModal Vigilance source record, converted to BrainVision format without filtering or re-referencing.",
-  "methods_description": "EEG and EOG were recorded with a Neuroscan SynAmps2 amplifier at 1000 Hz (62 scalp electrodes plus mastoids, and HEO/VEO channels). Each session had a short calibration block and, after a 3-minute rest, a long vigilance block of about 91 to 126 minutes. RSVP presented street-scene images at 10 Hz with about 4% pedestrian targets and a space-bar response. SSVEP used four flickering targets at 8, 9, 10 and 11 Hz to control a cursor.",
+  "description": "Raw continuous EEG and EOG recordings (Neuroscan SynAmps2, 1000 Hz) from 18 healthy adults, each recorded in four sessions while performing long brain-computer interface tasks designed to study vigilance. Two sessions used a rapid serial visual presentation (RSVP) target-image retrieval task and two used a steady-state visual evoked potential (SSVEP) cursor-control task. This copy contains the EEG/EOG subset of the MultiModal Vigilance dataset, converted to BIDS-EEG with BrainVision files and no filtering or re-referencing.",
+  "methods_description": "Eighteen participants completed four sessions on four separate days. Each session had a short calibration block followed by a long vigilance block of about 91 to 126 minutes. RSVP sessions presented street-scene images at 10 Hz with about 4% pedestrian targets, and participants pressed the space bar for targets. SSVEP sessions used four flickering targets at 8, 9, 10 and 11 Hz to control a cursor. EEG (62 scalp electrodes plus mastoids) and horizontal and vertical EOG were recorded with a Neuroscan SynAmps2 at 1000 Hz, with ground at AFz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,11 +34,6 @@
     },
     {
       "term": "SSVEP"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -78,7 +73,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "c1a731e6f59b06962881f612e6b2714a26064040452f2f6079afb3c61d43ae8b"
+  "source_hash": "2a67cdb6c1a4adfdaa1f6d67f218c3c2bb234510924858604032e767547ba993"
 }
